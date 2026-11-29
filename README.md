@@ -52,3 +52,22 @@ The SYN scan is a stealthy scanning technique used to identify open TCP ports on
 - The module path was `auxiliary/scanner/portscan/syn`.
 
 ![SYN Port Scanner Module](12-metasploit-syn-module.png)
+
+### Step 4: Set Target IP Address
+
+The target IP address was configured using the `RHOSTS` option.
+
+### Step 5: Set the Target Port
+
+The target port range was configured using the `PORTS` option.
+
+### Step 6: Set the Number of Threads
+
+The number of threads was configured to 20 using the `THREADS` option.
+
+**Observation:**
+- The target IP address was configured.
+- The port range was set to 1–1000.
+- The number of threads was set to 20.
+
+![Metasploit Configuration](13-metasploit-configuration.png)
