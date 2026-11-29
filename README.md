@@ -1,4 +1,3 @@
-# Lab6-MetasploitPortScanning
 # Lab 6 – Metasploit Port Scanning
 
 ## 1. Introduction
@@ -43,3 +42,13 @@ search portscan
 - The module was listed as `auxiliary/scanner/portscan/syn`.
 
 ![Search Portscan](/11-metasploit-portscan-search.png)
+
+### Step 3: Choose SYN Port Scanning
+
+The TCP SYN Port Scanner module was selected from the available Metasploit modules.
+The SYN scan is a stealthy scanning technique used to identify open TCP ports on a target host.
+
+- The TCP SYN Port Scanner module was successfully selected.
+- The module path was `auxiliary/scanner/portscan/syn`.
+
+![SYN Port Scanner Module](12-metasploit-syn-module.png)
