@@ -71,3 +71,18 @@ The number of threads was configured to 20 using the `THREADS` option.
 - The number of threads was set to 20.
 
 ![Metasploit Configuration](13-metasploit-configuration.png)
+
+### Step 7: Run SYN Port Scanning
+
+The SYN port scanning module was executed using the following command:
+
+```bash
+run
+```
+
+**Observation:**
+- The scan was completed successfully.
+- Metasploit scanned one host.
+- However, port 8000 was not displayed as an open port in the scan output.
+
+![Metasploit SYN Scan Result](14-metasploit-syn-scan.png)
