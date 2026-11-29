@@ -1,1 +1,45 @@
 # Lab6-MetasploitPortScanning
+# Lab 6 – Metasploit Port Scanning
+
+## 1. Introduction
+
+This lab focuses on using the Metasploit Framework to perform TCP SYN port scanning. The purpose is to identify open TCP ports on a target host and compare the results with Nmap scanning.
+
+## 2. Tools Used
+
+- **Operating System:** Kali Linux
+- **Tool:** Metasploit Framework v6.5.3-dev
+- **Target:** scanme.nmap.org
+- **Scanning Method:** TCP SYN Port Scan
+
+## 3. Procedure
+
+### Step 1: Open Metasploit
+
+The Metasploit Framework was launched using the following command:
+
+```bash
+msfconsole
+```
+
+**Observation:**
+- Metasploit Framework was successfully launched.
+- Version 6.5.3-dev was displayed.
+- The Metasploit command prompt was ready.
+
+![Metasploit Console](10-metasploit-console.png)
+
+### Step 2: Search Portscan Modules
+
+The available port scanning modules were searched using the following command:
+
+```bash
+search portscan
+```
+
+**Observation:**
+- Metasploit displayed several port scanning modules.
+- The TCP SYN Port Scanner was found.
+- The module was listed as `auxiliary/scanner/portscan/syn`.
+
+![Search Portscan](/11-metasploit-portscan-search.png)
