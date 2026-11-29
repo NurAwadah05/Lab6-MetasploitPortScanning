@@ -86,3 +86,12 @@ run
 - However, port 8000 was not displayed as an open port in the scan output.
 
 ![Metasploit SYN Scan Result](14-metasploit-syn-scan.png)
+
+### 4. Comparison Between Nmap and Metasploit
+
+The scanning results from Nmap and Metasploit were different.
+
+- Nmap successfully detected port `8000/tcp` as open.
+- Metasploit completed the SYN port scan but did not display port 8000 as open.
+
+**Result:** The results were not the same because Nmap detected an open port, while Metasploit did not report any open ports in its output.
